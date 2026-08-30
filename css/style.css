@@ -1,0 +1,364 @@
+@charset "UTF-8";
+
+/* 共通設定 */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family:
+    "Noto Sans JP", "メイリオ", "Hiragino Kaku Gothic ProN", sans-serif;
+  color: #444;
+
+  background-image: url("../images/background_image.gif");
+}
+
+.wrapper {
+  width: 1150px;
+  margin: 0 auto;
+}
+
+/* ヘッダー */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 1150px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ロゴ */
+header h1 a {
+  text-decoration: none;
+  color: #222;
+}
+
+header div {
+  display: flex;
+  margin: 0 auto 0 0;
+}
+
+header div img {
+  width: 50px;
+  margin-right: 0.5em;
+}
+
+/* ナビゲーション */
+header nav ul {
+  display: flex;
+  gap: 30px;
+  padding: 10px 20px;
+  margin-right: 20px;
+
+  list-style: none;
+}
+
+header nav ul li a {
+  text-decoration: none;
+
+  letter-spacing: 2px;
+  color: #333;
+}
+
+header nav ul li a:hover {
+  color: #86aeec;
+}
+
+/* メインビジュアル ＆キャッチコピー*/
+.main_visual {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.main_visual img {
+  width: 1000px;
+
+  filter: drop-shadow(5px 15px 5px #c7cdd7);
+}
+
+.main_wrapper {
+  position: relative;
+}
+
+.catchcopy {
+  position: absolute;
+  top: 80px;
+  left: 110px;
+
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+.catchcopy p {
+  font-size: 1.1rem;
+  font-weight: 200;
+  letter-spacing: 0.1em;
+
+  background: #333;
+  color: #fff;
+
+  padding: 20px 5px;
+}
+
+/* ニュース */
+.content_news {
+  margin: 100px 0;
+}
+
+.news {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+
+  width: 900px;
+  margin: 0 auto;
+}
+
+.news_card {
+  width: 220px;
+  padding: 20px 10px 0;
+
+  background: #f4f8ff;
+  border-radius: 10px;
+}
+
+.news_card img {
+  display: block;
+  margin: 0 auto;
+
+  width: 200px;
+}
+
+.news_card time {
+  padding-left: 10px;
+
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.content_news h2 {
+  text-align: center;
+  font-size: 2rem;
+
+  padding-bottom: 10px;
+}
+
+.news_card h4 {
+  padding: 5px 10px;
+  min-height: 3em;
+
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  color: #444;
+}
+
+.news_card a {
+  text-decoration: none;
+
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+
+  height: 100%;
+  padding: 5px;
+}
+
+.news_card a:hover {
+  opacity: 0.7;
+}
+
+/* プロダクト */
+.content_product {
+  margin: 100px 0;
+}
+
+.product {
+  width: 800px;
+  margin: 0 auto;
+
+  padding-top: 60px;
+
+  background: #f4f8ff;
+  border-radius: 10px;
+}
+
+.product_card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+
+  width: 700px;
+  margin: 0 auto;
+  padding-bottom: 60px;
+}
+
+.product_card img {
+  display: block;
+  margin: 0 auto;
+
+  width: 300px;
+}
+
+/* .product:nth-child("odd") {
+  justify-content: right;
+} */
+
+.content_product h2 {
+  text-align: center;
+  font-size: 2rem;
+
+  padding-bottom: 10px;
+}
+
+.product_text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.product_text h3 {
+  padding-top: 0;
+
+  font-size: 1.2rem;
+  font-weight: 350;
+  letter-spacing: 0.2em;
+
+  color: #333;
+  text-shadow: #e3eeff 2px 2px 2px;
+}
+
+.product_text strong {
+  padding: 0 0 0 10px;
+
+  font-size: 1rem;
+  font-weight: 300;
+  letter-spacing: 0.2em;
+
+  background: linear-gradient(transparent 65%, #ffeebe 35%);
+  color: #333;
+}
+
+.product_text_p {
+  padding: 0;
+  margin: 1.3em 0 0;
+
+  font-size: 0.85rem;
+  text-align: justify;
+  letter-spacing: 0.1em;
+  color: #444;
+}
+
+.product_text_p a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 80px;
+  height: 25px;
+  margin: 20px 0 0 auto;
+
+  font-family: "メイリオ", "Hiragino Kaku Gothic ProN", sans-serif;
+  text-decoration: none;
+  background-color: #333;
+  color: #fff;
+}
+
+.product_text_p a:hover {
+  opacity: 0.6;
+}
+
+/* アクセス */
+.access {
+  width: 800px;
+  margin: 0 auto;
+
+  padding: 60px 0;
+
+  background: #f4f8ff;
+  border-radius: 10px;
+}
+
+.access_info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+
+iframe {
+  display: block;
+  margin: 30px auto 0;
+}
+
+.content_access h2 {
+  text-align: center;
+  font-size: 2rem;
+
+  padding-bottom: 10px;
+}
+
+.access_text address,
+.access_text p {
+  padding: 0 0 0;
+  margin: 1.3em 0 0;
+
+  font-size: 0.85rem;
+  text-align: justify;
+  letter-spacing: 0.1em;
+  color: #444;
+}
+
+.access img {
+  width: 350px;
+}
+
+/* フッター */
+footer {
+  margin-top: 60px;
+
+  background-color: #f4f8ff;
+}
+
+.site_map {
+  padding: 30px 60px;
+}
+
+.site_map p {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: 222;
+}
+
+.site_map nav {
+  padding-top: 10px;
+}
+
+.site_map nav ul {
+  list-style: none;
+  padding-left: 30px;
+}
+
+.site_map nav ul li a {
+  text-decoration: none;
+  line-height: 1.7em;
+  color: #444;
+}
+
+.site_map .site_map_li li a {
+  font-size: 0.8rem;
+}
+
+.site_map_li li::before {
+  content: "- ";
+}
+
+footer small {
+  display: block;
+  text-align: center;
+}
