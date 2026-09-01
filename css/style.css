@@ -25,6 +25,34 @@ h2 {
   letter-spacing: 0.2em;
 }
 
+.content_news h2,
+.content_product h2,
+.content_access h2 {
+  font-size: 2rem;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+h2::first-letter {
+  color: #9b8bb5;
+}
+h2::after {
+  display: block;
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  color: #999;
+}
+
+.content_news h2::after {
+  content: "お知らせ";
+}
+.content_product h2::after {
+  content: "製品紹介";
+}
+.content_access h2::after {
+  content: "ご案内";
+}
+
 /* ヘッダー */
 header {
   display: flex;
@@ -80,6 +108,7 @@ header nav ul li a:hover {
   display: flex;
   justify-content: center;
   margin-top: 40px;
+  margin-bottom: 150px;
 }
 
 .main_visual img {
@@ -113,14 +142,14 @@ header nav ul li a:hover {
 
 /* ニュース */
 .content_news {
-  margin: 150px 0;
+  margin-bottom: 150px;
 }
 
 .news {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 40px;
 
   width: 600px;
   margin: 0 auto;
@@ -128,12 +157,12 @@ header nav ul li a:hover {
 
 .news_card {
   width: 240px;
-  padding-top: 20px;
 }
 
 .news_card img {
   display: block;
   width: 200px;
+  margin-bottom: 15px;
 }
 
 .news_card time {
@@ -143,15 +172,8 @@ header nav ul li a:hover {
   color: #666;
 }
 
-.content_news h2 {
-  text-align: center;
-  font-size: 2rem;
-
-  padding-bottom: 10px;
-}
-
 .news_card h3 {
-  padding: 5px 10px;
+  padding: 0 10px;
   min-height: 3em;
 
   font-size: 0.9rem;
@@ -161,16 +183,19 @@ header nav ul li a:hover {
 
 /* プロダクト */
 .content_product {
-  margin: 150px 0;
+  margin: 0 auto;
+  margin-bottom: 150px;
 }
 
 .product {
   width: 80%;
   max-width: 800px;
-  box-sizing: border-box;
 
-  margin: 30px auto 0;
-  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  margin: 0 auto;
 }
 
 .product_card {
@@ -181,7 +206,7 @@ header nav ul li a:hover {
 
   width: 85%;
   max-width: 700px;
-  padding: 60px 0;
+  padding: 60px 40px;
 
   border-bottom: 1px dotted #999;
 }
@@ -205,13 +230,6 @@ header nav ul li a:hover {
   border: #e5e1d8 solid 1px;
 }
 
-.content_product h2 {
-  text-align: center;
-  font-size: 2rem;
-
-  padding-bottom: 10px;
-}
-
 .product_text {
   display: flex;
   flex-direction: column;
@@ -231,7 +249,7 @@ header nav ul li a:hover {
   font-weight: 350;
   letter-spacing: 0.2em;
 
-  background: linear-gradient(transparent 65%, #e3eeff 65%);
+  background: linear-gradient(transparent 65%, #e4d9f4b8 65%);
   color: #333;
 }
 
@@ -249,28 +267,21 @@ header nav ul li a:hover {
 .access {
   width: 80%;
   max-width: 800px;
-  margin: 0 auto;
-
-  padding: 30px 0;
+  margin: 0 auto 150px;
 }
 
 .access_info {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 30px;
+  gap: 50px;
+
+  margin-bottom: 50px;
 }
 
 iframe {
   display: block;
-  margin: 30px auto 0;
-}
-
-.content_access h2 {
-  text-align: center;
-  font-size: 2rem;
-
-  padding-bottom: 10px;
+  margin: 0 auto;
 }
 
 .access_text address,
@@ -290,15 +301,28 @@ iframe {
 
 /* フッター */
 footer {
-  margin-top: 60px;
-
-  background-color: #edf2f8;
+  background-color: #71809b;
+  color: #fff;
 }
 
 .footer {
   display: flex;
-  justify-content: space-evenly;
+  justify-content: center;
   align-items: center;
+  gap: 200px;
+
+  padding: 50px 0;
+}
+
+.footer p,
+.footer a,
+.footer small {
+  color: #fff;
+}
+
+.footer img {
+  width: 100px;
+  margin-right: 20px;
 }
 
 .footer_info {
@@ -311,13 +335,22 @@ footer {
 }
 
 .site_map {
-  padding-top: 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.footer_info h3 {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.footer_info address {
+  padding-left: 24px;
 }
 
 .site_map p {
-  font-size: 1.5rem;
-  font-weight: bold;
-  color: #222;
+  font-size: 1.3rem;
+  font-weight: 500;
 }
 
 .site_map nav {
@@ -326,14 +359,20 @@ footer {
 
 .site_map nav ul {
   list-style: none;
-  padding-left: 30px;
 }
 
 .site_map nav ul li a {
   font-size: 0.9em;
+  font-weight: 500;
   text-decoration: none;
   line-height: 1.7em;
-  color: #444;
+  padding-left: 20px;
+}
+
+.site_map nav ul li ul li {
+  font-size: 0.9em;
+  padding-left: 40px;
+  font-weight: 350;
 }
 
 .site_map nav ul li a:hover {
@@ -353,8 +392,6 @@ footer small {
   padding: 15px 0;
   text-align: center;
   font-size: 0.7rem;
-  color: #777;
-  text-align: center;
 }
 
 /* レスポンシブ */
