@@ -6,12 +6,14 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family:
     "Noto Sans JP", "メイリオ", "Hiragino Kaku Gothic ProN", sans-serif;
-  color: #444;
-  background-image: radial-gradient(#dfe6ef 1px, transparent 1px);
-  background-size: 20px 20px;
+  color: #5e5b6e;
 }
 
 .wrapper {
@@ -36,6 +38,7 @@ h2 {
 h2::first-letter {
   color: #9b8bb5;
 }
+
 h2::after {
   display: block;
   font-size: 0.8rem;
@@ -46,9 +49,11 @@ h2::after {
 .content_news h2::after {
   content: "お知らせ";
 }
+
 .content_product h2::after {
   content: "製品紹介";
 }
+
 .content_access h2::after {
   content: "ご案内";
 }
@@ -63,12 +68,18 @@ header {
   max-width: 1150px;
   margin: 0 auto;
   padding: 20px;
+
+  background-color: #fff;
+}
+
+.wrapper {
+  background-color: #fff;
 }
 
 /* ロゴ */
 header h1 a {
   text-decoration: none;
-  color: #222;
+  color: #444;
 }
 
 header div {
@@ -95,12 +106,15 @@ header nav ul {
 header nav ul li a {
   text-decoration: none;
 
+  padding: 0.3rem 1rem;
+
   letter-spacing: 2px;
-  color: #333;
+  color: #5e5b6e;
 }
 
 header nav ul li a:hover {
-  color: #9b8bb5;
+  color: #ffffff;
+  background-color: #222;
 }
 
 /* メインビジュアル ＆キャッチコピー*/
@@ -114,6 +128,9 @@ header nav ul li a:hover {
 .main_visual img {
   width: 1000px;
 
+}
+
+.main_visual_img {
   filter: drop-shadow(3px 8px 8px #c7cdd7);
 }
 
@@ -138,6 +155,20 @@ header nav ul li a:hover {
   color: #fff;
 
   padding: 20px 5px;
+}
+
+.pop {
+  position: absolute;
+  bottom: -50px;
+  right: -60px;
+}
+
+.pop img {
+  width: 300px;
+}
+
+.pop img:hover {
+  filter: brightness(80%);
 }
 
 /* ニュース */
@@ -178,7 +209,7 @@ header nav ul li a:hover {
 
   font-size: 0.9rem;
   letter-spacing: 0.1em;
-  color: #444;
+  color: #5e5b6e;
 }
 
 /* プロダクト */
@@ -208,7 +239,7 @@ header nav ul li a:hover {
   max-width: 700px;
   padding: 60px 40px;
 
-  border-bottom: 1px dotted #999;
+  border-bottom: 1px solid #dfd6e3;
 }
 
 .product_card:first-child {
@@ -241,7 +272,7 @@ header nav ul li a:hover {
   font-weight: 500;
   letter-spacing: 0.2em;
 
-  color: #333;
+  color: #5e5b6e;
 }
 
 .product_text strong {
@@ -250,7 +281,7 @@ header nav ul li a:hover {
   letter-spacing: 0.2em;
 
   background: linear-gradient(transparent 65%, #e4d9f4b8 65%);
-  color: #333;
+  color: #5e5b6e;
 }
 
 .product_text_p {
@@ -260,7 +291,7 @@ header nav ul li a:hover {
   font-weight: 350;
   text-align: justify;
   letter-spacing: 0.1em;
-  color: #444;
+  color: #5e5b6e;
 }
 
 /* アクセス */
@@ -292,7 +323,7 @@ iframe {
   font-style: normal;
   text-align: justify;
   letter-spacing: 0.1em;
-  color: #444;
+  color: #5e5b6e;
 }
 
 .access img {
@@ -301,24 +332,19 @@ iframe {
 
 /* フッター */
 footer {
-  background-color: #71809b;
-  color: #fff;
+  background-color: #eee8f7b8;
+  color: #5e5b6e;
 }
 
 .footer {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 200px;
+  gap: 300px;
 
-  padding: 50px 0;
+  padding: 30px 0 0;
 }
 
-.footer p,
-.footer a,
-.footer small {
-  color: #fff;
-}
 
 .footer img {
   width: 100px;
@@ -367,6 +393,7 @@ footer {
   text-decoration: none;
   line-height: 1.7em;
   padding-left: 20px;
+  color: #5e5b6e;
 }
 
 .site_map nav ul li ul li {
@@ -389,13 +416,14 @@ footer {
 
 footer small {
   display: block;
-  padding: 15px 0;
+  padding: 0 0 15px;
   text-align: center;
   font-size: 0.7rem;
 }
 
 /* レスポンシブ */
 @media (max-width: 768px) {
+
   /* 共通 */
   .wrapper {
     width: 100%;
